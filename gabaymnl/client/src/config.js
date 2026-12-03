@@ -1,0 +1,1 @@
+export const API = `http://${window.location.hostname}:5000`

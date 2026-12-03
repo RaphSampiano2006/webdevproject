@@ -1,0 +1,23 @@
+# Mga dependency (malaki at kusang nabubuo ng npm install)
+node_modules/
+
+# MGA SIKRETO: HUWAG I-COMMIT
+.env
+.env.*
+!.env.example
+center_accounts*.csv
+
+# Mga database dump na may totoong datos ng user
+*_users.sql
+*_sessions.sql
+
+# Mga nabubuong file
+dist/
+*.log
+
+# Editor at system
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

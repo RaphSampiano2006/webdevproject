@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html {
+  overflow-y: scroll;
+}
+
+body {
+ margin: 0;
+ font-family: Arial, sans-serif;
+ background: #f8fafc;
+}
